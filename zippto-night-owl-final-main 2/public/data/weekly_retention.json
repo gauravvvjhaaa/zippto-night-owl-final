@@ -1,0 +1,192 @@
+{
+  "version": "1.0",
+  "cohortCutoffWeek": "2026-10-19",
+  "notes": "Night users whose first post-launch night order occurred on or before the week of 19 Oct 2026.",
+  "seriesByCity": {
+    "all": [
+      {
+        "weeksLater": 0,
+        "label": "Week 0",
+        "cohortSize": 7496,
+        "retainedUsers": 7496,
+        "retentionPct": 100
+      },
+      {
+        "weeksLater": 1,
+        "label": "Week 1",
+        "cohortSize": 7496,
+        "retainedUsers": 2456,
+        "retentionPct": 32.76
+      },
+      {
+        "weeksLater": 2,
+        "label": "Week 2",
+        "cohortSize": 7496,
+        "retainedUsers": 2423,
+        "retentionPct": 32.32
+      },
+      {
+        "weeksLater": 3,
+        "label": "Week 3",
+        "cohortSize": 7496,
+        "retainedUsers": 2394,
+        "retentionPct": 31.94
+      },
+      {
+        "weeksLater": 4,
+        "label": "Week 4",
+        "cohortSize": 7496,
+        "retainedUsers": 2359,
+        "retentionPct": 31.47
+      }
+    ],
+    "Bengaluru": [
+      {
+        "weeksLater": 0,
+        "label": "Week 0",
+        "cohortSize": 2582,
+        "retainedUsers": 2582,
+        "retentionPct": 100
+      },
+      {
+        "weeksLater": 1,
+        "label": "Week 1",
+        "cohortSize": 2582,
+        "retainedUsers": 867,
+        "retentionPct": 33.58
+      },
+      {
+        "weeksLater": 2,
+        "label": "Week 2",
+        "cohortSize": 2582,
+        "retainedUsers": 836,
+        "retentionPct": 32.38
+      },
+      {
+        "weeksLater": 3,
+        "label": "Week 3",
+        "cohortSize": 2582,
+        "retainedUsers": 816,
+        "retentionPct": 31.6
+      },
+      {
+        "weeksLater": 4,
+        "label": "Week 4",
+        "cohortSize": 2582,
+        "retainedUsers": 792,
+        "retentionPct": 30.67
+      }
+    ],
+    "Mumbai": [
+      {
+        "weeksLater": 0,
+        "label": "Week 0",
+        "cohortSize": 2300,
+        "retainedUsers": 2300,
+        "retentionPct": 100
+      },
+      {
+        "weeksLater": 1,
+        "label": "Week 1",
+        "cohortSize": 2300,
+        "retainedUsers": 730,
+        "retentionPct": 31.74
+      },
+      {
+        "weeksLater": 2,
+        "label": "Week 2",
+        "cohortSize": 2300,
+        "retainedUsers": 743,
+        "retentionPct": 32.3
+      },
+      {
+        "weeksLater": 3,
+        "label": "Week 3",
+        "cohortSize": 2300,
+        "retainedUsers": 735,
+        "retentionPct": 31.96
+      },
+      {
+        "weeksLater": 4,
+        "label": "Week 4",
+        "cohortSize": 2300,
+        "retainedUsers": 757,
+        "retentionPct": 32.91
+      }
+    ],
+    "Gurugram": [
+      {
+        "weeksLater": 0,
+        "label": "Week 0",
+        "cohortSize": 1318,
+        "retainedUsers": 1318,
+        "retentionPct": 100
+      },
+      {
+        "weeksLater": 1,
+        "label": "Week 1",
+        "cohortSize": 1318,
+        "retainedUsers": 422,
+        "retentionPct": 32.02
+      },
+      {
+        "weeksLater": 2,
+        "label": "Week 2",
+        "cohortSize": 1318,
+        "retainedUsers": 424,
+        "retentionPct": 32.17
+      },
+      {
+        "weeksLater": 3,
+        "label": "Week 3",
+        "cohortSize": 1318,
+        "retainedUsers": 440,
+        "retentionPct": 33.38
+      },
+      {
+        "weeksLater": 4,
+        "label": "Week 4",
+        "cohortSize": 1318,
+        "retainedUsers": 419,
+        "retentionPct": 31.79
+      }
+    ],
+    "Hyderabad": [
+      {
+        "weeksLater": 0,
+        "label": "Week 0",
+        "cohortSize": 1296,
+        "retainedUsers": 1296,
+        "retentionPct": 100
+      },
+      {
+        "weeksLater": 1,
+        "label": "Week 1",
+        "cohortSize": 1296,
+        "retainedUsers": 437,
+        "retentionPct": 33.72
+      },
+      {
+        "weeksLater": 2,
+        "label": "Week 2",
+        "cohortSize": 1296,
+        "retainedUsers": 420,
+        "retentionPct": 32.41
+      },
+      {
+        "weeksLater": 3,
+        "label": "Week 3",
+        "cohortSize": 1296,
+        "retainedUsers": 403,
+        "retentionPct": 31.1
+      },
+      {
+        "weeksLater": 4,
+        "label": "Week 4",
+        "cohortSize": 1296,
+        "retainedUsers": 391,
+        "retentionPct": 30.17
+      }
+    ]
+  }
+}
