@@ -1,6 +1,0 @@
-{
-  "gross_margin_on_goods": 0.22,
-  "packaging_cost_per_order": 7,
-  "night_store_cost_per_store_per_night_inr": 2300,
-  "notes": "SYNTHETIC test fixture cost sheet for automated pipeline verification only."
-}
